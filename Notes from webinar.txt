@@ -1,0 +1,36 @@
+>80 % FLH -> flexibility option is required
+emission factor not considering grid emission (0.17 ets or 0.22 for NG)
+
+COP>2 excempts you for flexibility limit?
+
+
+threshold for 5 MW thermal at the moment
+
+innovation is already implicit due to minimum delivery temperature of >100 *C
+
+ISO 500001 temperatures and heat flow (MWh) to be metered
+
+heat recovery is not considered
+
+completion guarantee 8 % of the maximum grant amount
+released at entry-into-operation (EiO)
+
+2 years to reach financial close after signing grant agreement
+
+4 years to reach EiO after signing the grant agreement
+
+no prefinancing
+
+subsidy received bi-anually based on heat produced (MWh)
+
+
+maximum payment limited to 130 % 
+
+below 30 % of exptected volume for three years -> grant terminated
+
+proof of decormissioning if replacing previous solution
+
+maximum bid amount is 250 M€ pr project
+
+
+It is not clever that everybody should remove their

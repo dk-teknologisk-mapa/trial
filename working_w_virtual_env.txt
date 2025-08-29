@@ -1,0 +1,27 @@
+#Use spec file to create exe
+conda activate myproject2
+pyinstaller main_change.spec
+
+##########################################################################
+
+#create a totally new environment
+conda create --name myenv python=3.8
+conda create --name mypipproject python=3.9
+
+#activate environment
+conda activate myproject
+
+#install required packages with
+conda instal package
+
+
+#export settings of current environment
+conda list --export > environment.yml
+
+#Create a New Environment from the YAML File
+conda env create -f environment.yml
+
+
+#deactivate environment
+conda deactivate
+
